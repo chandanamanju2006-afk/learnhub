@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>LearnHub</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="materials.html">Materials</a>
+        <a href="progress.html">Progress</a>
+    </nav>
+</header>
+
+<section class="materials">
+    <h1>HTML Quiz</h1>
+    <p>Test your knowledge!</p>
+
+    <div class="material-card">
+        <h2>What does HTML stand for?</h2>
+
+        <p><input type="radio" name="answer" value="wrong">
+        High Text Machine Language</p>
+
+        <p><input type="radio" name="answer" value="correct">
+        Hyper Text Markup Language</p>
+
+        <p><input type="radio" name="answer" value="wrong">
+        Home Tool Markup Language</p>
+
+        <button type="button" id="submitBtn">Submit Answer</button>
+
+        <h3 id="result"></h3>
+    </div>
+</section>
+
+<script>
+document.getElementById("submitBtn").addEventListener("click", function() {
+    let answer = document.querySelector('input[name="answer"]:checked');
+    let result = document.getElementById("result");
+
+    if (answer === null) {
+        result.innerText = "Please select an answer!";
+    } else if (answer.value === "correct") {
+        result.innerText = "Correct! Your score is 1/1.";
+    } else {
+        result.innerText = "Incorrect! Try again."}
+</script>
+</body>
+</html>

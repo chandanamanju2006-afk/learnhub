@@ -1,0 +1,59 @@
+/* Study Materials Page */
+
+.materials {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.materials h1 {
+    color: #594638;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.materials p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.material-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.material-card {
+    background: #fffaf4;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.material-card h2 {
+    color: #594638;
+    margin-bottom: 12px;
+}
+
+.material-card p {
+    margin-bottom: 20px;
+}
+
+.material-card a {
+    display: inline-block;
+    background: #594638;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.material-card a:hover {
+    background: #8b6d55;
+}
+
+@media (max-width: 600px) {
+    .material-container {
+        grid-template-columns: 1fr;
+    }
+}
